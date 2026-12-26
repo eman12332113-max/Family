@@ -14,6 +14,43 @@ html,body{margin:0}#root[hidden],.qb-static[hidden]{display:none!important}body{
 .file-card .file-button.offline-selected{background:#6d1a36!important;color:#fff6ec!important;border-color:#e8b34b!important}
 .qb-placeholder{background:#2b1620!important;color:#e8b34b!important}
 .qbc-fit-panel p,.qbc-fit-panel li,.qbc-fit-panel dd,.qbc-fit-panel dt{color:#ffe9c9}
+</style><style id="grid-comfort">
+/* تحسين الشبكة: شبكة المتاجر */
+.qb-directory-list{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;grid-auto-flow:row dense;align-items:stretch}
+.qb-shop-entry:not(.qb-shop-active) .qb-shop-button{position:relative;flex-direction:column;justify-content:flex-start;text-align:center;gap:8px;block-size:100%;padding:16px 8px 14px}
+.qb-shop-entry:not(.qb-shop-active) .qb-shop-copy{flex:none;gap:4px;justify-items:center}
+.qb-shop-entry:not(.qb-shop-active) .qb-shop-chevron{display:none}
+.qb-shop-entry:not(.qb-shop-active) .qb-shop-copy strong{font-size:17px;line-height:1.35}
+.qb-shop-marker{width:44px;height:44px;border-radius:12px}
+.qb-shop-active{grid-column:1/-1}
+.qb-shop-panel{padding:10px 8px}
+/* شبكة المنتجات */
+.qb-items{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;align-items:stretch}
+.qb-item,.qb-shop-entry .qb-item{display:flex;flex-direction:column;padding:8px}
+.qb-item-head{order:0;margin-block-end:6px;padding-inline:2px}
+.qb-item-title,.qb-shop-entry .qb-item-title{font-size:15px;line-height:1.5}
+.qb-item-title>span{display:none}
+.qb-item-head p{font-size:12px}
+.qb-offer{border:0;background:transparent;padding:0;margin:0}
+/* بطاقة بعرض واحد: الصورة فوق والسعر تحتها */
+.qb-item:not(:has(.qb-offer~.qb-offer)) .qb-item-head p{display:none}
+.qb-item:not(:has(.qb-offer~.qb-offer)) .qb-offer{flex:1;display:flex;flex-direction:column}
+.qb-item:not(:has(.qb-offer~.qb-offer)) .qb-offer-main{grid-template-columns:minmax(0,1fr);gap:8px}
+.qb-item:not(:has(.qb-offer~.qb-offer)) .qb-thumb{aspect-ratio:4/3}
+.qb-item:not(:has(.qb-offer~.qb-offer)) .qb-foot{margin-block-start:auto;flex-direction:column;align-items:stretch;text-align:center;gap:2px}
+.qb-shop-entry .qb-item:not(:has(.qb-offer~.qb-offer)) .qb-merchant strong{display:none}
+/* المقارنة بين أكثر من متجر تأخذ السطر كله */
+.qb-item:has(.qb-offer~.qb-offer){grid-column:1/-1}
+.qb-item:has(.qb-offer~.qb-offer) .qb-offer{padding:10px 8px 4px;margin-block-start:8px;border:1px solid var(--ds-hairline);border-radius:10px}
+.qb-item .qb-best:has(~.qb-offer),.qb-item .qb-offer~.qb-best{border-color:var(--gold)}
+/* قراءة أريح */
+.qb-offer-price{font-size:23px}
+.qb-pack{font-size:13px}
+.qb-product,.qb-meta,.qb-foot{font-size:12px;line-height:1.65}
+.qb-meta{margin-block-start:4px}
+.qb-credit{font-size:10px;opacity:.8}
+.qb-credit a{min-height:28px;color:var(--ds-ink-2)}
+.qb-foot a{justify-content:center;border:1px solid #e8b34b80;border-radius:8px;text-decoration:none;margin-block-start:4px;padding-inline:8px}
 </style></head><body><aside class="offline-snapshot"><a href="https://eman12332113-max.github.io/Family/offers.html" target="_blank" rel="noopener noreferrer"><span lang="ar" dir="rtl">النسخة الأحدث</span> · <span lang="en" dir="ltr">Live page</span></a> · <bdi>2026-12-26</bdi></aside><main id="qb-static-preview" class="qb-static" aria-labelledby="qb-static-title" dir="rtl">
 <header><p class="qb-static-kicker">نسخة للقراءة بدون تشغيل الصفحة</p><h1 id="qb-static-title">عروض قطر</h1><p class="qb-static-summary">١٬٢٦٥ عرض ساري بعد تحديث ٢٦ ديسمبر ٢٠٢٦ · ١١ متجر</p><p>القائمة دي فيها أمثلة من كل متجر. البحث والمقارنة والفروع والحاسبة بتحتاج فتح الملف في متصفح بيدعم تشغيل الصفحة.</p><p><strong>آخر تحديث:</strong> ٢٦ ديسمبر ٢٠٢٦ مساءً بتوقيت قطر. شلنا العروض المنتهية وضفنا فلايرز النهاردة. راجع الفرع والمصدر قبل ما تروح.</p><p lang="en" dir="ltr">Read-only view. These are dated samples, not live prices. Open the file in a browser that runs JavaScript for the full catalog and calculator.</p></header>
 <section aria-labelledby="qb-new-today"><h2 id="qb-new-today">جديد النهاردة ٢٦ ديسمبر</h2>
