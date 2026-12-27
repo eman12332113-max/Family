@@ -1,0 +1,19 @@
+{
+  "name": "ويبقى الأثر",
+  "short_name": "ويبقى الأثر",
+  "start_url": "./sadaqah.html",
+  "scope": "./",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#ffffff",
+  "theme_color": "#14532d",
+  "icons": [
+    {
+      "src": "icon-sadaqah.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

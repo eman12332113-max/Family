@@ -1,0 +1,19 @@
+{
+  "name": "عروض قطر",
+  "short_name": "عروض قطر",
+  "start_url": "./offers.html",
+  "scope": "./",
+  "display": "standalone",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#ffffff",
+  "theme_color": "#b45309",
+  "icons": [
+    {
+      "src": "icon-offers.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

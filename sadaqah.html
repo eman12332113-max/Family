@@ -437,7 +437,7 @@
   html[data-theme="dark"] .nawawi-cell.current{color:#ffe9a8}
   html[data-theme="dark"] .tool-btn,html[data-theme="dark"] .back-btn{color:var(--ink)}
 </style>
-</head>
+<link rel="manifest" href="manifest-sadaqah.json"><meta name="theme-color" content="#14532d"><link rel="apple-touch-icon" href="icon-sadaqah-192.png"><meta name="mobile-web-app-capable" content="yes"></head>
 <body data-page="home">
 
 <!-- سطر علوي بسيط — من غير مقدمة، الصفحة تفتح على المواقيت مباشرة -->
@@ -2139,5 +2139,5 @@ var NAWAWI = [
   });
 })();
 </script>
-</body>
+<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js')}</script></body>
 </html>
